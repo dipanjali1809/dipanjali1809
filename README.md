@@ -75,7 +75,15 @@ dipanjali = {
 
 ### Data Analysis & Visualization
 
-<img src="https://skillicons.dev/icons?i=numpy,pandas,matplotlib"/>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
+<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
+<img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white"/>
+
+</div>
+
 
 ### Database
 
@@ -104,19 +112,26 @@ alt="GitHub Streak"
 
 # 📈 GitHub Activity Graph
 
+
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dipanjali1809&theme=tokyo-night"/>
+<img
+width="100%"
+src="https://github-readme-activity-graph.vercel.app/graph?username=dipanjali1809&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true"
+alt="Dipanjali's GitHub Activity Graph"
+/>
 
 </div>
+
 
 ---
 
 # 🐍 Contribution Snake
 
+
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/dipanjali1809/dipanjali1809/output/github-contribution-grid-snake-dark.svg"/>
+<img src="https://raw.githubusercontent.com/dipanjali1809/dipanjali1809/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
 
 </div>
 
