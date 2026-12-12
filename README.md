@@ -108,8 +108,6 @@ alt="GitHub Streak"
 
 </div>
 
----
-
 
 # 🐍 Contribution Snake
 
