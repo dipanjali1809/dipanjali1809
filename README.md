@@ -110,31 +110,15 @@ alt="GitHub Streak"
 
 ---
 
-# 📈 GitHub Activity Graph
-
-
-<div align="center">
-
-<img
-width="100%"
-src="https://github-readme-activity-graph.vercel.app/graph?username=dipanjali1809&bg_color=1a1b27&color=70a5fd&line=bf91f3&point=38bdae&area=true&hide_border=true"
-alt="Dipanjali's GitHub Activity Graph"
-/>
-
-</div>
-
-
----
 
 # 🐍 Contribution Snake
 
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/dipanjali1809/dipanjali1809/output/github-contribution-grid-snake-dark.svg" width="100%" alt="Contribution Snake"/>
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
 
 </div>
-
 ---
 
 # 🤖 Random Dev Quote
